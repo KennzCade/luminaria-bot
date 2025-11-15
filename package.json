@@ -1,0 +1,17 @@
+{
+  "name": "discordbot",
+  "version": "1.0.0",
+  "description": "Bot of Luminaria",
+  "keywords": [],
+  "license": "ISC",
+  "author": "Kavish",
+  "type": "commonjs",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "dependencies": {
+    "discord.js": "^13.17.1",
+    "express": "^5.1.0"
+  }
+}
